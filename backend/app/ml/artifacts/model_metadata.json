@@ -1,0 +1,134 @@
+{
+  "selected_model": "linear_svm",
+  "model_version": "v20260823_131324",
+  "trained_at_utc": "2026-08-23T13:13:24.334383+00:00",
+  "selection_method": "0.40*PR_AUC + 0.30*Recall(fraud) + 0.30*F1(fraud), evaluated on validation split",
+  "validation_metrics": {
+    "model": "linear_svm",
+    "accuracy": 0.9852,
+    "precision": 0.9231,
+    "recall": 0.7129,
+    "f1": 0.8045,
+    "roc_auc": 0.9911,
+    "pr_auc": 0.8919,
+    "confusion_matrix": [
+      [
+        2261,
+        6
+      ],
+      [
+        29,
+        72
+      ]
+    ],
+    "train_seconds": 14.19,
+    "composite_score": 0.812
+  },
+  "test_metrics": {
+    "model": "linear_svm",
+    "accuracy": 0.9878,
+    "precision": 0.8673,
+    "recall": 0.8416,
+    "f1": 0.8543,
+    "roc_auc": 0.9924,
+    "pr_auc": 0.8912,
+    "confusion_matrix": [
+      [
+        2255,
+        13
+      ],
+      [
+        16,
+        85
+      ]
+    ]
+  },
+  "random_state": 42,
+  "decision_threshold": 0.5,
+  "all_validation_results": [
+    {
+      "model": "linear_svm",
+      "accuracy": 0.9852,
+      "precision": 0.9231,
+      "recall": 0.7129,
+      "f1": 0.8045,
+      "roc_auc": 0.9911,
+      "pr_auc": 0.8919,
+      "confusion_matrix": [
+        [
+          2261,
+          6
+        ],
+        [
+          29,
+          72
+        ]
+      ],
+      "train_seconds": 14.19,
+      "composite_score": 0.812
+    },
+    {
+      "model": "logistic_regression",
+      "accuracy": 0.9616,
+      "precision": 0.5291,
+      "recall": 0.901,
+      "f1": 0.6667,
+      "roc_auc": 0.9864,
+      "pr_auc": 0.7995,
+      "confusion_matrix": [
+        [
+          2186,
+          81
+        ],
+        [
+          10,
+          91
+        ]
+      ],
+      "train_seconds": 1.22,
+      "composite_score": 0.7901
+    },
+    {
+      "model": "xgboost",
+      "accuracy": 0.9785,
+      "precision": 0.7841,
+      "recall": 0.6832,
+      "f1": 0.7302,
+      "roc_auc": 0.9772,
+      "pr_auc": 0.818,
+      "confusion_matrix": [
+        [
+          2248,
+          19
+        ],
+        [
+          32,
+          69
+        ]
+      ],
+      "train_seconds": 201.13,
+      "composite_score": 0.7512
+    },
+    {
+      "model": "random_forest",
+      "accuracy": 0.9738,
+      "precision": 0.898,
+      "recall": 0.4356,
+      "f1": 0.5867,
+      "roc_auc": 0.9751,
+      "pr_auc": 0.7587,
+      "confusion_matrix": [
+        [
+          2262,
+          5
+        ],
+        [
+          57,
+          44
+        ]
+      ],
+      "train_seconds": 18.27,
+      "composite_score": 0.6102
+    }
+  ]
+}

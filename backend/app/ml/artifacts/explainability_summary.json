@@ -1,0 +1,247 @@
+{
+  "top_fraud_indicative_features": [
+    {
+      "feature": "link url",
+      "weight": 1.7778
+    },
+    {
+      "feature": "accion",
+      "weight": 1.5454
+    },
+    {
+      "feature": "administrative",
+      "weight": 1.4174
+    },
+    {
+      "feature": "aptitude staffing",
+      "weight": 1.2381
+    },
+    {
+      "feature": "link",
+      "weight": 1.1977
+    },
+    {
+      "feature": "aptitude",
+      "weight": 1.0796
+    },
+    {
+      "feature": "time hospital",
+      "weight": 1.0645
+    },
+    {
+      "feature": "accounting",
+      "weight": 1.0519
+    },
+    {
+      "feature": "money",
+      "weight": 1.0366
+    },
+    {
+      "feature": "leveraging career",
+      "weight": 0.9857
+    },
+    {
+      "feature": "timejob",
+      "weight": 0.9798
+    },
+    {
+      "feature": "accounting administrative",
+      "weight": 0.9523
+    },
+    {
+      "feature": "process provide",
+      "weight": 0.9472
+    },
+    {
+      "feature": "oil",
+      "weight": 0.9367
+    },
+    {
+      "feature": "customer service",
+      "weight": 0.9339
+    },
+    {
+      "feature": "hotel",
+      "weight": 0.917
+    },
+    {
+      "feature": "data entry",
+      "weight": 0.8618
+    },
+    {
+      "feature": "oil energy",
+      "weight": 0.8385
+    },
+    {
+      "feature": "migration",
+      "weight": 0.8299
+    },
+    {
+      "feature": "offshore",
+      "weight": 0.8296
+    },
+    {
+      "feature": "hospital",
+      "weight": 0.8289
+    },
+    {
+      "feature": "supplier",
+      "weight": 0.8193
+    },
+    {
+      "feature": "engineering",
+      "weight": 0.8159
+    },
+    {
+      "feature": "sigma",
+      "weight": 0.8013
+    },
+    {
+      "feature": "high school",
+      "weight": 0.7912
+    },
+    {
+      "feature": "assistant",
+      "weight": 0.779
+    },
+    {
+      "feature": "staffing solutions",
+      "weight": 0.7732
+    },
+    {
+      "feature": "office manager",
+      "weight": 0.7673
+    },
+    {
+      "feature": "financing",
+      "weight": 0.7599
+    },
+    {
+      "feature": "mi",
+      "weight": 0.7524
+    }
+  ],
+  "top_legitimate_indicative_features": [
+    {
+      "feature": "english",
+      "weight": -0.9034
+    },
+    {
+      "feature": "time associate",
+      "weight": -0.8138
+    },
+    {
+      "feature": "successful",
+      "weight": -0.7516
+    },
+    {
+      "feature": "recruitment",
+      "weight": -0.7377
+    },
+    {
+      "feature": "commission",
+      "weight": -0.7311
+    },
+    {
+      "feature": "pm",
+      "weight": -0.6909
+    },
+    {
+      "feature": "digital",
+      "weight": -0.6756
+    },
+    {
+      "feature": "currently",
+      "weight": -0.6682
+    },
+    {
+      "feature": "implement",
+      "weight": -0.6577
+    },
+    {
+      "feature": "based",
+      "weight": -0.6565
+    },
+    {
+      "feature": "client",
+      "weight": -0.6485
+    },
+    {
+      "feature": "companies",
+      "weight": -0.6439
+    },
+    {
+      "feature": "associate",
+      "weight": -0.637
+    },
+    {
+      "feature": "order",
+      "weight": -0.6282
+    },
+    {
+      "feature": "know",
+      "weight": -0.6227
+    },
+    {
+      "feature": "comfortable",
+      "weight": -0.6163
+    },
+    {
+      "feature": "expected",
+      "weight": -0.6159
+    },
+    {
+      "feature": "open",
+      "weight": -0.608
+    },
+    {
+      "feature": "search",
+      "weight": -0.5989
+    },
+    {
+      "feature": "bachelor",
+      "weight": -0.5945
+    },
+    {
+      "feature": "hardware",
+      "weight": -0.5758
+    },
+    {
+      "feature": "growing",
+      "weight": -0.5693
+    },
+    {
+      "feature": "bachelor degree",
+      "weight": -0.5681
+    },
+    {
+      "feature": "sales representative",
+      "weight": -0.564
+    },
+    {
+      "feature": "fun",
+      "weight": -0.5624
+    },
+    {
+      "feature": "medical",
+      "weight": -0.5545
+    },
+    {
+      "feature": "custom",
+      "weight": -0.5515
+    },
+    {
+      "feature": "care provider",
+      "weight": -0.549
+    },
+    {
+      "feature": "days",
+      "weight": -0.5484
+    },
+    {
+      "feature": "essential",
+      "weight": -0.537
+    }
+  ],
+  "method": "Exact SHAP values for a linear decision function: contribution_i = w_i * (x_i - mean_i(train)). Coefficients averaged across the 3 CalibratedClassifierCV folds of the underlying LinearSVC."
+}

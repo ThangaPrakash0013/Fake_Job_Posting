@@ -1,0 +1,38 @@
+{
+  "tfidf_max_features": 20000,
+  "tfidf_ngram_range": [
+    1,
+    2
+  ],
+  "tfidf_vocab_size": 20000,
+  "signal_feature_names": [
+    "desc_length",
+    "title_length",
+    "num_urls",
+    "num_emails",
+    "num_phone_numbers",
+    "caps_ratio",
+    "exclamation_count",
+    "punctuation_ratio",
+    "num_suspicious_keywords",
+    "has_salary_range",
+    "salary_unrealistic",
+    "urgency_language",
+    "payment_request_language",
+    "work_from_home_claim",
+    "no_experience_pattern",
+    "guaranteed_income_language",
+    "credential_harvesting_language",
+    "missing_company_profile",
+    "missing_company_logo",
+    "missing_requirements",
+    "missing_benefits",
+    "has_screening_questions",
+    "generic_email_domain",
+    "excessive_punctuation_run",
+    "short_description_flag"
+  ],
+  "total_feature_dim": 20025,
+  "tfidf_feature_count": 20000,
+  "signal_feature_count": 25
+}
